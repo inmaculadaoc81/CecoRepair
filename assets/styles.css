@@ -203,10 +203,13 @@ footer{background:var(--dark);color:#fff;padding:34px 0}
 .footer{display:flex;justify-content:space-between;gap:30px;align-items:center}
 .footer img{height:38px;max-width:260px;background:#fff;padding:6px 10px;border-radius:10px}
 
-@media(max-width:920px){
+/* Menú hamburguesa hasta 1240px: con el enlace Blog, el menú completo no cabe en una sola línea por debajo de ese ancho */
+@media(max-width:1240px){
   .menu-btn{display:block}
   .links{display:none;position:absolute;left:0;right:0;top:78px;background:#fff;padding:18px 20px 22px;flex-direction:column;align-items:flex-start;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .links.open{display:flex}
+}
+@media(max-width:920px){
   .hero-grid,.care-grid,.contact-grid{grid-template-columns:1fr}
   .problem-grid{grid-template-columns:repeat(2,1fr)}
   .steps-grid{grid-template-columns:repeat(2,1fr)}
